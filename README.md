@@ -3,7 +3,7 @@
 ## What is this project?
 This project checks if credit card numbers are valid using simple JavaScript code. It helps you learn how to work with arrays, functions, and basic validation logic.
 
-## Key Concepts for Beginners
+## Key Concepts
 
 ### 1. Arrays
 Credit card numbers are stored as arrays of numbers. For example:
